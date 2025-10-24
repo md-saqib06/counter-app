@@ -1,6 +1,16 @@
+import { NotesProvider } from "@/context/NotesContext";
 import { Stack } from "expo-router";
-import "./globals.css"
+import "./globals.css";
 
 export default function RootLayout() {
-  return <Stack />;
+  return (
+    <NotesProvider>
+      <Stack
+        screenOptions={{
+          headerShown: false
+        }}
+      />
+    </NotesProvider>
+
+  );
 }
